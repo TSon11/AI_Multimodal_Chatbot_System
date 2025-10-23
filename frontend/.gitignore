@@ -1,24 +1,87 @@
-# Logs
-logs
+# =========================
+# GLOBAL CONFIG
+# =========================
+# Environment variables
+.env
+*.env
+backend/.env
+frontend/.env
+
+# =========================
+# PYTHON / FASTAPI BACKEND
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
 *.log
+*.pid
+*.db
+*.sqlite3
+*.sqlite
+instance/
+.mypy_cache/
+.pytest_cache/
+coverage/
+htmlcov/
+venv/
+env/
+ENV/
+.venv/
+
+# Ignore build artifacts
+dist/
+build/
+.eggs/
+*.egg-info/
+
+# Ignore IDE configs
+.vscode/
+.idea/
+*.swp
+
+# Ignore static/media upload folders (if any)
+backend/uploads/
+backend/temp/
+backend/media/
+backend/staticfiles/
+
+# =========================
+# REACT FRONTEND
+# =========================
+node_modules/
+build/
+dist/
+.cache/
+coverage/
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
-pnpm-debug.log*
-lerna-debug.log*
-
-node_modules
-dist
-dist-ssr
-*.local
-
-# Editor directories and files
-.vscode/*
-!.vscode/extensions.json
-.idea
 .DS_Store
-*.suo
-*.ntvs*
-*.njsproj
-*.sln
-*.sw?
+
+# Ignore local environment files
+frontend/.env.local
+frontend/.env.development
+frontend/.env.production
+frontend/.env.test
+
+# =========================
+# MISC
+# =========================
+# OS
+Thumbs.db
+.DS_Store
+
+# Logs
+*.log
+logs/
+debug.log
+
+# =========================
+# SECURITY
+# =========================
+# Never commit secrets or credentials
+secrets.json
+credentials.json
+*.pem
+*.key
+*.crt
