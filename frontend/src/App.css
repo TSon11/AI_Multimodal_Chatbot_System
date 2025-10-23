@@ -1,0 +1,57 @@
+/* Toàn bộ nền và căn giữa ứng dụng */
+html, body {
+  height: 100%;
+  margin: 0;
+  background-color: #f8f9fa;
+}
+
+.app-wrapper {
+  display: flex;
+  justify-content: center; /* căn giữa ngang */
+  align-items: center;     /* căn giữa dọc */
+  height: 100vh;           /* chiếm toàn màn hình */
+}
+
+.app-container {
+  width: 600px;
+  max-width: 90%;
+  background: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+
+/* Tiêu đề và các nút tab */
+h3 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.btn-group {
+  display: flex;
+  justify-content: space-between;
+}
+
+/* Hộp chat */
+.chat-box {
+  border: 1px solid #dee2e6;
+  border-radius: 8px;
+  padding: 10px;
+  height: 400px;
+  overflow-y: auto;
+  background: #fafafa;
+  margin-bottom: 10px;
+}
+
+/* Ô nhập và nút gửi */
+input[type="text"] {
+  flex: 1;
+  border: 1px solid #ced4da;
+  border-radius: 6px;
+  padding: 8px;
+}
+
+button {
+  border-radius: 6px;
+}

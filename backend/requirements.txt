@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+openai
+pandas
+python-dotenv
+aiofiles
+python-multipart
+requests
