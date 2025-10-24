@@ -1,6 +1,9 @@
 ﻿# AI_Multimodal_Chatbot_System
 
-## How to Run Locally
+## I. Video demo
+https://github.com/user-attachments/assets/f4420d68-3886-4cbd-bc3b-9efa6ecb1545
+
+## II. How to Run Locally
 
 ### 1. Clone the Repository
 ```bash
@@ -49,4 +52,5 @@ Chat with text (Text Chat)
 Upload and ask questions about images (Image Chat)
 
 Upload CSV files or URLs for data analysis (CSV Chat)
+
 
